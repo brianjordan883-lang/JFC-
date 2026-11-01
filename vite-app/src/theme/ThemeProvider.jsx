@@ -4,8 +4,11 @@ import { ThemeContext } from './ThemeContext';
 const KEY = 'jfc_theme';
 
 function initialTheme() {
-  const saved = localStorage.getItem(KEY);
-  return saved === 'light' || saved === 'dark' ? saved : 'dark';
+  try {
+    const saved = localStorage.getItem(KEY);
+    if (saved === 'light' || saved === 'dark') return saved;
+  } catch { /* память браузера недоступна */ }
+  return 'dark';
 }
 
 export default function ThemeProvider({ children }) {
@@ -13,7 +16,7 @@ export default function ThemeProvider({ children }) {
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    localStorage.setItem(KEY, theme);
+    try { localStorage.setItem(KEY, theme); } catch { /* ignore */ }
   }, [theme]);
 
   const value = useMemo(

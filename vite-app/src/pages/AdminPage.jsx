@@ -4,6 +4,7 @@ import { useTranslation } from '../i18n/I18nContext';
 import { navigate } from '../router';
 import { api, isDemo } from '../api/api';
 import Link from '../components/Link';
+import ThemeToggle from '../components/ThemeToggle';
 import AdminCrud from '../admin/AdminCrud';
 import {
   scheduleFields, scheduleColumns, scheduleName,
@@ -41,6 +42,7 @@ export default function AdminPage() {
           <span className="admin-title">{t('admin.title')}</span>
           <div className="admin-bar-actions">
             <span className="admin-user">{user.login}</span>
+            <ThemeToggle />
             <Link to="/" className="header-link">{t('admin.toSite')}</Link>
             <button type="button" className="btn btn-outline btn-sm" onClick={async () => { await logout(); navigate('/'); }}>
               {t('nav.logout')}

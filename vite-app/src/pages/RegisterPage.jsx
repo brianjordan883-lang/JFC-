@@ -3,6 +3,7 @@ import { useAuth } from '../auth/AuthContext';
 import { useTranslation } from '../i18n/I18nContext';
 import { navigate } from '../router';
 import Link from '../components/Link';
+import ThemeToggle from '../components/ThemeToggle';
 import OAuthButtons from './OAuthButtons';
 import PasswordField from './PasswordField';
 import './LoginPage.css';
@@ -58,6 +59,7 @@ export default function RegisterPage() {
   if (sent) {
     return (
       <main className="login-page">
+      <div className="login-theme"><ThemeToggle /></div>
         <div className="login-card" role="status">
           <h1>{t('login.checkTitle')}</h1>
           <p className="login-sub">{t('login.checkEmail', { email: form.email })}</p>
@@ -69,6 +71,7 @@ export default function RegisterPage() {
 
   return (
     <main className="login-page">
+      <div className="login-theme"><ThemeToggle /></div>
       <form className="login-card" onSubmit={submit} noValidate>
         <Link to="/" className="logo">JFC <span>GYM</span></Link>
         <h1>{t('login.registerTitle')}</h1>

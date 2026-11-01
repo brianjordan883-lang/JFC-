@@ -4,6 +4,7 @@ import { NAV_LINKS, SECTIONS } from '../config/site';
 import { useTranslation } from '../i18n/I18nContext';
 import { useAuth } from '../auth/AuthContext';
 import LangSwitcher from './LangSwitcher';
+import ThemeToggle from './ThemeToggle';
 import Link from './Link';
 import './Header.css';
 
@@ -77,6 +78,7 @@ export default function Header({ onBook }) {
           <div className="header-account">
             <Account />
           </div>
+          <ThemeToggle />
           <LangSwitcher />
           <button type="button" className="btn btn-primary btn-sm header-book" onClick={book}>
             {t('nav.book')}
@@ -109,6 +111,7 @@ export default function Header({ onBook }) {
           </button>
           <div className="mobile-nav-extra">
             <Account onNavigate={closeMenu} />
+            <ThemeToggle />
             <LangSwitcher />
           </div>
         </div>,

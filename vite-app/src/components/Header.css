@@ -209,7 +209,7 @@
 }
 
 @media (max-width: 480px) {
-  .header-actions .lang { display: none; } /* на телефоне язык — в меню */
+  .header-actions .lang, .header-actions .theme-toggle { display: none; } /* на телефоне язык и тема — в меню */
 }
 
 /* До 1100px меню, вход и язык — в «бургере», чтобы шапка не переполнялась */
