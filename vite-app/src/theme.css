@@ -1,0 +1,59 @@
+:root {
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --color-black: #f4f4f1;
+  --color-dark: #ffffff;
+  --color-dark-alt: #ebebe7;
+  --color-border: #d8d8d2;
+  --color-white: #14171b;
+  --color-gray: #596067;
+  --color-red: #e11919;
+  --color-red-dark: #b81212;
+}
+
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-primary,
+.btn-danger:hover,
+.schedule-tab-active,
+.pricing-badge,
+.lang-btn.is-active,
+.page-btn.is-active,
+.pay-check {
+  color: #fff;
+}
+
+.header:not(.header-scrolled):not(.header-menu-open) {
+  --color-white: #f2f2f2;
+  --color-gray: #d0d3d8;
+  --color-border: rgba(255, 255, 255, 0.28);
+}
+
+:root[data-theme='light'] .header-scrolled {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.gallery-item span,
+.lightbox-close {
+  color: #fff;
+}
+
+:root[data-theme='light'] .skeleton::after {
+  background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.06), transparent);
+}
+
+:root[data-theme='light'] .ig-link {
+  color: var(--color-white);
+  border-color: var(--color-white);
+}
+
+:root[data-theme='light'] .ig-link:hover {
+  background: var(--color-red);
+  border-color: var(--color-red);
+  color: #fff;
+}

@@ -1,0 +1,63 @@
+.trainer-modal {
+  max-width: 420px;
+  padding-top: 0;
+}
+
+.trainer-modal-photo {
+  width: calc(100% + 64px);
+  margin-left: -32px;
+  margin-top: -0px;
+  aspect-ratio: 1 / 1;
+  max-height: 55vh;
+  overflow: hidden;
+  background: #0b0b0e;
+}
+
+.trainer-modal-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: grayscale(30%);
+}
+
+.trainer-modal-name {
+  font-family: var(--font-display);
+  font-size: 26px;
+  text-transform: uppercase;
+  font-style: italic;
+  margin-top: 24px;
+}
+
+.trainer-modal-direction {
+  color: var(--color-red);
+  font-family: var(--font-label);
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-top: 6px;
+  margin-bottom: 20px;
+}
+
+.trainer-modal-block {
+  margin-bottom: 16px;
+}
+
+.trainer-modal-block span {
+  display: block;
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-gray);
+  margin-bottom: 4px;
+}
+
+.trainer-modal-block p {
+  font-size: 14px;
+  color: var(--color-white);
+}
+
+.trainer-modal-btn {
+  width: 100%;
+  margin-top: 10px;
+}

@@ -1,0 +1,16 @@
+@media (max-width: 600px) {
+  .header-actions { gap: 10px; }
+  .lang-btn { padding: 6px 8px; }
+  .search { max-width: none; }
+  .admin-toolbar > * { flex: 1 1 100%; }
+  .admin-add { width: 100%; }
+  .admin-title { flex-basis: 100%; order: 3; }
+  .admin-bar-actions { gap: 12px; }
+}
+
+@media (max-width: 380px) {
+  .container { padding: 0 16px; }
+  .logo { font-size: 20px; }
+  .header-actions { gap: 8px; }
+  .schedule-tab { padding: 12px 14px; }
+}

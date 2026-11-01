@@ -1,0 +1,11 @@
+.lang { display: inline-flex; border: 1px solid var(--color-border); }
+.lang-btn {
+  padding: 6px 10px;
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--color-gray);
+  transition: all 0.2s ease;
+}
+.lang-btn:hover { color: var(--color-white); }
+.lang-btn.is-active { background: var(--color-red); color: var(--color-white); }

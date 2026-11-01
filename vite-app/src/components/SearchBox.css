@@ -1,0 +1,44 @@
+.search {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+}
+
+.search svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-50%);
+  color: var(--color-gray);
+  pointer-events: none;
+}
+
+.search input {
+  width: 100%;
+  padding: 13px 14px 13px 44px;
+  background: var(--color-dark);
+  border: 1px solid var(--color-border);
+  color: var(--color-white);
+  font: 500 15px var(--font-body);
+}
+
+.search input::placeholder {
+  color: var(--color-gray);
+}
+
+.search input:focus {
+  outline: none;
+  border-color: var(--color-red);
+}
+
+.search-section {
+  margin-top: 32px;
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  padding: 24px 0;
+  color: var(--color-gray);
+}

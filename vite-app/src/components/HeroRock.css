@@ -1,0 +1,144 @@
+.hr {
+  background: #0b0b0e;
+  color: #fff;
+  font-family: 'Manrope', sans-serif;
+}
+
+.hr__body {
+  position: relative;
+  min-height: 600px;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  align-items: center;
+  padding: 80px 6vw 0; /* сверху место под закреплённую шапку */
+}
+
+.hr__body::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #0b0b0e 0%, #0b0b0e 35%, rgba(11, 11, 14, 0.2) 70%, transparent 100%);
+}
+
+.hr__box {
+  position: relative;
+  z-index: 2;
+  background: #141418;
+  padding: 48px 40px;
+  max-width: 460px;
+  text-align: center;
+}
+
+.hr__box h1 {
+  margin: 0 0 16px;
+  font-size: 34px;
+  line-height: 1.15;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.hr__box h1 span {
+  color: #ff1f1f;
+}
+
+.hr__box p {
+  margin: 0 0 28px;
+  color: #aaa;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.hr__btns {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hr__btn {
+  padding: 12px 20px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: inherit;
+  border: 1px solid #fff;
+}
+
+.hr__btn--fill {
+  background: #fff;
+  color: #111;
+}
+
+.hr__btn--fill:hover {
+  background: #ff1f1f;
+  border-color: #ff1f1f;
+  color: #fff;
+}
+
+.hr__btn--line {
+  background: transparent;
+  color: #fff;
+}
+
+.hr__btn--line:hover {
+  background: #fff;
+  color: #111;
+}
+
+.hr__tag {
+  position: absolute;
+  right: 6vw;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  text-align: right;
+  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  /* тёмная плашка, чтобы текст читался поверх фото */
+  background: rgba(11, 11, 14, 0.78);
+  backdrop-filter: blur(4px);
+  border-right: 3px solid #ff1f1f;
+  padding: 14px 18px;
+}
+
+.hr__tag span {
+  display: block;
+}
+
+.hr__tag b {
+  display: block;
+  color: #ff1f1f;
+}
+
+@media (max-width: 800px) {
+  .hr__body {
+    min-height: 80vh;
+    align-items: flex-end;
+    padding: 80px 16px 24px;
+  }
+
+  .hr__body::before {
+    background: linear-gradient(0deg, #0b0b0e 10%, rgba(11, 11, 14, 0.3) 70%);
+  }
+
+  .hr__box {
+    padding: 28px 20px;
+    max-width: none;
+    width: 100%;
+  }
+
+  .hr__box h1 {
+    font-size: 26px;
+  }
+
+  .hr__tag {
+    display: none;
+  }
+}
