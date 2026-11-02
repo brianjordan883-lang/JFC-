@@ -208,8 +208,12 @@
   .nav-desktop a { font-size: 12px; }
 }
 
+/* Телефон: язык и тема всегда видны в шапке, а «Записаться» — в меню и на главном экране */
 @media (max-width: 480px) {
-  .header-actions .lang, .header-actions .theme-toggle { display: none; } /* на телефоне язык и тема — в меню */
+  .header-actions { gap: 8px; }
+  .header-actions .header-book { display: none; }
+  .header-actions .lang-btn { padding: 7px 8px; }
+  .header-actions .theme-toggle { width: 32px; height: 32px; }
 }
 
 /* До 1100px меню, вход и язык — в «бургере», чтобы шапка не переполнялась */

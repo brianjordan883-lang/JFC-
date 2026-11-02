@@ -70,9 +70,7 @@ export default function LoginPage() {
 
         <OAuthButtons providers={providers} onSelect={social} disabled={busy} />
 
-        {demo ? (
-          <small className="login-demo">{t('login.demo')}</small>
-        ) : (
+        {!demo && (
           <p className="login-switch">{t('login.noAccount')} <Link to="/register">{t('login.register')}</Link></p>
         )}
         <Link to="/" className="login-back">{t('login.back')}</Link>

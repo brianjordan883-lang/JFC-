@@ -111,8 +111,6 @@ export default function Header({ onBook }) {
           </button>
           <div className="mobile-nav-extra">
             <Account onNavigate={closeMenu} />
-            <ThemeToggle />
-            <LangSwitcher />
           </div>
         </div>,
         document.body
